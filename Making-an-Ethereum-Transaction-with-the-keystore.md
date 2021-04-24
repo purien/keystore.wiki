@@ -1,6 +1,8 @@
 ## Download the demo software kit for Windows
 
-* Download the zip file and unzip it.
+* Download the zip file (keystore-demo.zip) and unzip it.  <br>
+-- If JAVA is already installed in your PC, download https://github.com/purien/keystore/blob/main/keystore-demo.zip <br>
+-- If JAVA is not installed in your PC, download https://1drv.ms/u/s!Ap4-JxQjUzcfa5npqwHaJFPZu0E?e=Enc8bT  (which includes the JDK, 65MB)
 * Modify the file keystore_demo/eth/mypp.txt with your Ropsten Testnet private key.
 
 ## Update the GasPrice
