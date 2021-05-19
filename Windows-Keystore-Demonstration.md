@@ -1,5 +1,3 @@
-# Windows Keystore Demonstration
-
 ## What do you need ?
 * A windows laptop
 * A javacard 3.0.4 (or more)
