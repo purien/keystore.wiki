@@ -9,8 +9,6 @@
 ## Example of smartcard reader: SCR3310 V2 USB (about 15€)
 https://www.smartcardfocus.com/shop/ilp/id~864/scr3310-v2-usb-smartcard-reader/p/index.shtml
 
-
-
 ## Download the software for windows
 * https://github.com/purien/keystore/raw/main/DemoWin32.zip
 * unzip the zip  archive somewhere
@@ -22,7 +20,7 @@ https://www.smartcardfocus.com/shop/ilp/id~864/scr3310-v2-usb-smartcard-reader/p
 * The message "quit" disconnects the server
 # 
 ## Start the TLS server for windows
-* ./keystore
+* ./keystore.exe
 * the server runs on port 7777
 
 ## Start the openssl client
