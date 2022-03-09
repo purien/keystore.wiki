@@ -55,6 +55,9 @@ See https://github.com/purien/keystore/wiki/Making-an-Ethereum-Transaction-with-
 
 ![keystore wi-fi board](https://github.com/purien/keystore/blob/main/keystore01.jpg)
 
+# Personal HSM
+![Personal HSM board](https://github.com/purien/keystore/blob/main/grid_16_s4.jpg)
+
 # OPENSSL examples
 
 ## OPENSSL command line
